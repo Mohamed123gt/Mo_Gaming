@@ -54,6 +54,8 @@ int main()
            int i = 0;
     
 
+		   mario.setOrigin(60, 0); // علشان لما اعمل scale(-1,1) يبقي مركز الصورة في النص مش علي الشمال
+
     Event event;
     while (window.isOpen())
     {
@@ -66,7 +68,7 @@ int main()
 
         if (Keyboard::isKeyPressed(Keyboard::Right))
         {
-            //mario.scale(1, 1);
+            mario.setScale(1, 1);   // هترجع دي بقا علشان يبص الناحيه الثانيه 
             i++;
             i = i % 3;
             
@@ -76,8 +78,8 @@ int main()
         }
         if (Keyboard::isKeyPressed(Keyboard::Left))
         {
-            mario.setTexture(mTex1);
-            mario.scale(-1,1);
+           // mario.setTexture(mTex1);     انت كنت بتخليه لما يجي تضغط على زرار الشمال بيعمل سيت تيكستر  اللي هو اصلا اساسه يمين وبعد كده يروح عامل ست سكيل شمال وبعدين يمين وبعدين يساعد كده شمال.  
+			mario.setScale(-1, 1);    // setScale مش scale (-1,1)   يا اهوج 
             i++;
             i = i % 3;
             mario.setTextureRect(IntRect((i * 120), 0, 120, 108));

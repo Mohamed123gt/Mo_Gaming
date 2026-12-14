@@ -1,5 +1,5 @@
 ﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(550,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (ConsoleApplication1.vcxproj).  This can lead to incorrect clean and rebuild behavior.
   Main.cpp
-D:\games\mario\SFML Template\ConsoleApplication1\Main.cpp(34,33): warning C4305: 'argument': truncation from 'double' to 'float'
-D:\games\mario\SFML Template\ConsoleApplication1\Main.cpp(34,27): warning C4305: 'argument': truncation from 'double' to 'float'
-  ConsoleApplication1.vcxproj -> D:\games\mario\SFML Template\x64\Debug\SFML Template.exe
+F:\github\Mo_Gaming\SFML Template\ConsoleApplication1\Main.cpp(34,33): warning C4305: 'argument': truncation from 'double' to 'float'
+F:\github\Mo_Gaming\SFML Template\ConsoleApplication1\Main.cpp(34,27): warning C4305: 'argument': truncation from 'double' to 'float'
+  ConsoleApplication1.vcxproj -> F:\github\Mo_Gaming\SFML Template\x64\Debug\SFML Template.exe

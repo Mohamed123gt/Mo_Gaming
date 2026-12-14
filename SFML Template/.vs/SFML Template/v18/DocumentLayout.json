@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\games\\mario\\SFML Template\\",
+  "WorkspaceRootPath": "F:\\github\\Mo_Gaming\\SFML Template\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AEAC8384-1F3B-4B46-B595-738C74C38920}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\games\\mario\\SFML Template\\ConsoleApplication1\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{AEAC8384-1F3B-4B46-B595-738C74C38920}|ConsoleApplication1\\ConsoleApplication1.vcxproj|F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{AEAC8384-1F3B-4B46-B595-738C74C38920}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AEAC8384-1F3B-4B46-B595-738C74C38920}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\games\\mario\\SFML Template\\ConsoleApplication1\\Main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{AEAC8384-1F3B-4B46-B595-738C74C38920}|ConsoleApplication1\\ConsoleApplication1.vcxproj|F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\Main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{AEAC8384-1F3B-4B46-B595-738C74C38920}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\Main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\games\\mario\\SFML Template\\ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -28,9 +28,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Main.h",
-              "DocumentMoniker": "D:\\games\\mario\\SFML Template\\ConsoleApplication1\\Main.h",
+              "DocumentMoniker": "F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\Main.h",
               "RelativeDocumentMoniker": "ConsoleApplication1\\Main.h",
-              "ToolTip": "D:\\games\\mario\\SFML Template\\ConsoleApplication1\\Main.h",
+              "ToolTip": "F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\Main.h",
               "RelativeToolTip": "ConsoleApplication1\\Main.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
@@ -41,9 +41,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Glyph.hpp",
-              "DocumentMoniker": "D:\\games\\mario\\SFML Template\\ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp",
+              "DocumentMoniker": "F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp",
               "RelativeDocumentMoniker": "ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp",
-              "ToolTip": "D:\\games\\mario\\SFML Template\\ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp",
+              "ToolTip": "F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp",
               "RelativeToolTip": "ConsoleApplication1\\SFML-2.6.1\\include\\SFML\\Graphics\\Glyph.hpp",
               "ViewState": "AgIAADAAAAAAAAAAAAAmwDAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
@@ -54,11 +54,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Main.cpp",
-              "DocumentMoniker": "D:\\games\\mario\\SFML Template\\ConsoleApplication1\\Main.cpp",
+              "DocumentMoniker": "F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\Main.cpp",
               "RelativeDocumentMoniker": "ConsoleApplication1\\Main.cpp",
-              "ToolTip": "D:\\games\\mario\\SFML Template\\ConsoleApplication1\\Main.cpp",
-              "RelativeToolTip": "ConsoleApplication1\\Main.cpp",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "ToolTip": "F:\\github\\Mo_Gaming\\SFML Template\\ConsoleApplication1\\Main.cpp*",
+              "RelativeToolTip": "ConsoleApplication1\\Main.cpp*",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-06T15:00:42.235Z",
               "EditorCaption": "",
