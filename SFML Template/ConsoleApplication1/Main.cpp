@@ -61,7 +61,6 @@ int main()
     stage.setPosition(2, 620);
     stage.setScale(1.15, 1.15);
 
-    //
 
     Texture mTex;
     mTex.loadFromFile("mario walk animation F.png");
