@@ -11,6 +11,34 @@
 using namespace std;
 using namespace sf;
 
+
+
+
+
+void set_animation(float& timer, float deltaTime, int& counter,
+    Sprite& sprite, int frameCount, int frameWidth, int frameHeight, int yOffset)
+{
+    
+
+    timer += deltaTime;
+    if (timer >= 0.17f)
+    {
+        // reset timer and update the counter to move to the next frame
+        timer = 0.f;
+        // update the counter to move to the next frame, wrapping around using modulo
+        counter = (counter + 1) % frameCount;
+
+        // update the texture rectangle of the sprite to display the current frame
+        sprite.setTextureRect(IntRect(counter * frameWidth, yOffset, frameWidth, frameHeight));
+    }
+}
+    
+
+
+
+
+
+
 int main()
 {
     
@@ -38,6 +66,7 @@ int main()
            mTex.loadFromFile("mario walk animation F.png");
            Sprite mario;
            mario.setTexture(mTex);
+           mario.setTextureRect(IntRect(0, 0, 120, 108));
            mario.setPosition(0, 770);
 
 
@@ -49,16 +78,20 @@ int main()
 
            Clock gClk;
            float dTime = 0;
-
+           float speed = 100;
 
            int i = 0;
     
+
+           float anicount = 0;
 
 		   mario.setOrigin(60, 0); // علشان لما اعمل scale(-1,1) يبقي مركز الصورة في النص مش علي الشمال
 
     Event event;
     while (window.isOpen())
     {
+        dTime = gClk.restart().asSeconds();
+
         while (window.pollEvent(event))
         {
             if (event.type == sf::Event::Closed)
@@ -72,9 +105,10 @@ int main()
             i++;
             i = i % 3;
             
-            mario.setTextureRect(IntRect((i * 120), 0, 120, 108));
+            //mario.setTextureRect(IntRect((i * 120), 0, 120, 108));
             mario.move(1, 0);
 
+            set_animation(anicount, dTime, i, mario, 3, 120, 108, 0);
         }
         if (Keyboard::isKeyPressed(Keyboard::Left))
         {
@@ -82,13 +116,15 @@ int main()
 			mario.setScale(-1, 1);    // setScale مش scale (-1,1)   يا اهوج 
             i++;
             i = i % 3;
-            mario.setTextureRect(IntRect((i * 120), 0, 120, 108));
+            
+            set_animation(anicount, dTime, i, mario, 3, 120, 108, 0);
+
+            
             mario.move(-1, 0);
 
         }
         
 
-        dTime = gClk.restart().asSeconds();
 
         window.clear();
         window.draw(back);
