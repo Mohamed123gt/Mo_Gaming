@@ -85,10 +85,16 @@ int main()
     Clock gClk;
     float dTime = 0.0f;
     float speed = 500.0f;
-    float gravity = 100.0f;
+    const float gravity = 100.0f;
+    float jump = 50;
+    float voly = 0;
     int i = 0;
 
-    int mni3;
+    
+
+    //mario.setTextureRect(IntRect(0,0))
+
+
 
     float anicount = 0;
 
@@ -104,7 +110,9 @@ int main()
             if (event.type == sf::Event::Closed)
                 window.close();
 
+           
         }
+        
 
         if (Keyboard::isKeyPressed(Keyboard::Right))
         {
@@ -128,13 +136,22 @@ int main()
         }
         if (Keyboard::isKeyPressed(Keyboard::Space))
         {
-            speed += gravity * dTime;
+            voly = -jump;
 
             mario.setTexture(mtex2);
-            mario.move(0, speed * dTime);
+           
+
+
             //set_animation(anicount, dTime, i, mario, 3, 120, 108, 0);
         }
+            voly += gravity * dTime;
+            mario.move(0, voly * dTime);
 
+        if (mario.getPosition().y >= 770)
+        {
+            voly = 0;
+            mario.setTexture(mTex);
+        }
 
         window.clear();
         window.draw(back);
