@@ -54,7 +54,7 @@ int main()
            int i = 0;
     
 
-		   mario.setOrigin(60, 54); // علشان لما اعمل scale(-1,1) يبقي مركز الصورة في النص مش علي الشمال
+		   mario.setOrigin(60, 0); // علشان لما اعمل scale(-1,1) يبقي مركز الصورة في النص مش علي الشمال
 
     Event event;
     while (window.isOpen())
