@@ -18,7 +18,7 @@ using namespace sf;
 void set_animation(float& timer, float deltaTime, int& counter,
     Sprite& sprite, int frameCount, int frameWidth, int frameHeight, int yOffset)
 {
-    
+
 
     timer += deltaTime;
     if (timer >= 0.17f)
@@ -32,7 +32,7 @@ void set_animation(float& timer, float deltaTime, int& counter,
         sprite.setTextureRect(IntRect(counter * frameWidth, yOffset, frameWidth, frameHeight));
     }
 }
-    
+
 
 
 
@@ -41,56 +41,56 @@ void set_animation(float& timer, float deltaTime, int& counter,
 
 int main()
 {
-    
-    
-       RenderWindow window = { VideoMode(1440,900)," Mo " };
 
 
-       Texture backGround;
-       backGround.loadFromFile("platform-video-game-background_398492-15385.png");
-       
-       Sprite back;
-       back.setTexture(backGround);
-       back.setPosition(0, 10);
-       back.setScale(2.5, 2.5);
-
-       Texture stageTex;
-       stageTex.loadFromFile("stage_elemnts1.png");
-           Sprite stage;
-           stage.setTexture(stageTex);
-           stage.setPosition(2, 620);
-           stage.setScale(1.15, 1.15);
-
-    
-           Texture mTex;
-           mTex.loadFromFile("mario walk animation F.png");
-           Sprite mario;
-           mario.setTexture(mTex);
-           mario.setTextureRect(IntRect(0, 0, 120, 108));
-           mario.setPosition(0, 770);
+    RenderWindow window = { VideoMode(1440,900)," Mo " };
 
 
-           Texture mTex1;
-           mTex1.loadFromFile("mario walk animation.png");
-           Sprite mario1;
-           mario1.setTexture(mTex1);
-           mario1.setPosition(0, 770);
+    Texture backGround;
+    backGround.loadFromFile("platform-video-game-background_398492-15385.png");
+
+    Sprite back;
+    back.setTexture(backGround);
+    back.setPosition(0, 10);
+    back.setScale(2.5, 2.5);
+
+    Texture stageTex;
+    stageTex.loadFromFile("stage_elemnts1.png");
+    Sprite stage;
+    stage.setTexture(stageTex);
+    stage.setPosition(2, 620);
+    stage.setScale(1.15, 1.15);
 
 
-           Texture mtex2;
-           mtex2.loadFromFile("mario jump.png");
-           
+    Texture mTex;
+    mTex.loadFromFile("mario walk animation F.png");
+    Sprite mario;
+    mario.setTexture(mTex);
+    mario.setTextureRect(IntRect(0, 0, 120, 108));
+    mario.setPosition(0, 770);
 
-           Clock gClk;
-           float dTime = 0;
-           float speed = 250;
 
-           int i = 0;
-    
+    Texture mTex1;
+    mTex1.loadFromFile("mario walk animation.png");
+    Sprite mario1;
+    mario1.setTexture(mTex1);
+    mario1.setPosition(0, 770);
 
-           float anicount = 0;
 
-		   mario.setOrigin(60, 0); // علشان لما اعمل scale(-1,1) يبقي مركز الصورة في النص مش علي الشمال
+    Texture mtex2;
+    mtex2.loadFromFile("mario jump.png");
+
+
+    Clock gClk;
+    float dTime = 0.0f;
+    float speed = 500.0f;
+    float gravity = 100.0f;
+    int i = 0;
+
+
+    float anicount = 0;
+
+    mario.setOrigin(60, 0); // علشان لما اعمل scale(-1,1) يبقي مركز الصورة في النص مش علي الشمال
 
     Event event;
     while (window.isOpen())
@@ -101,30 +101,37 @@ int main()
         {
             if (event.type == sf::Event::Closed)
                 window.close();
-            
+
         }
 
         if (Keyboard::isKeyPressed(Keyboard::Right))
         {
             mario.setScale(1, 1);   // هترجع دي بقا علشان يبص الناحيه الثانيه 
-           
-             
+
+
             mario.move(1 * dTime * speed, 0);
 
             set_animation(anicount, dTime, i, mario, 3, 120, 108, 0);
         }
         if (Keyboard::isKeyPressed(Keyboard::Left))
         {
-           // mario.setTexture(mTex1);     انت كنت بتخليه لما يجي تضغط على زرار الشمال بيعمل سيت تيكستر  اللي هو اصلا اساسه يمين وبعد كده يروح عامل ست سكيل شمال وبعدين يمين وبعدين يساعد كده شمال.  
-			mario.setScale(-1, 1);    // setScale مش scale (-1,1)   يا اهوج 
-             
+            // mario.setTexture(mTex1);     انت كنت بتخليه لما يجي تضغط على زرار الشمال بيعمل سيت تيكستر  اللي هو اصلا اساسه يمين وبعد كده يروح عامل ست سكيل شمال وبعدين يمين وبعدين يساعد كده شمال.  
+            mario.setScale(-1, 1);    // setScale مش scale (-1,1)   يا اهوج 
+
             set_animation(anicount, dTime, i, mario, 3, 120, 108, 0);
 
-            
+
             mario.move(-1 * dTime * speed, 0);
 
         }
-        
+        if (Keyboard::isKeyPressed(Keyboard::Space))
+        {
+            speed += gravity * dTime;
+
+            mario.setTexture(mtex2);
+            mario.move(0, speed * dTime);
+            //set_animation(anicount, dTime, i, mario, 3, 120, 108, 0);
+        }
 
 
         window.clear();
@@ -134,6 +141,6 @@ int main()
         window.display();
 
     }
-    
+
     return 0;
 }
