@@ -87,6 +87,7 @@ int main()
     float gravity = 100.0f;
     int i = 0;
 
+    int mni3;
 
     float anicount = 0;
 
