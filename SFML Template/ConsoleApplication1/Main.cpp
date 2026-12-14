@@ -138,7 +138,7 @@ int main()
         {
             voly = -jump;
 
-            mario.setTexture(mtex2);
+			mario.setTexture(mtex2, true);    // true علشان لما يروح يعمل سيت تيكستر  علي صورة النطه ميعملش ريستارت للانيميشن بتاعه ويخليه يفضل زي ما هو
            
 
 
@@ -149,8 +149,10 @@ int main()
 
         if (mario.getPosition().y >= 770)
         {
+			mario.setPosition(mario.getPosition().x, 770);         // علشان ميعديش الارض ويقف علي الارض بالظبط 
             voly = 0;
             mario.setTexture(mTex);
+            mario.setTextureRect(IntRect(i * 120, 0, 120, 108));
         }
 
         window.clear();
